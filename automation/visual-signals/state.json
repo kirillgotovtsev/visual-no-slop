@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_completed_week": null,
-  "last_run_id": "2026-W50",
-  "base_git_sha": "c83a1d31bb0536b8ddd2212bb6c69256e29865b4",
+  "last_run_id": "2026-W51",
+  "base_git_sha": "981173cf2412d0eca9a425e83777ff4a6f6f9924",
   "input_sha256": {
     "automation/visual-signals/RUNBOOK.md": "ef425ef404892d8f09eb001c7b926abe3e30db0a81fb3a00604a05e3c543b180",
     "automation/visual-signals/SCHEDULED_PROMPT.txt": "4295357264272cc297af9d5378fc89797290aa10115acc7f69bb82661a3cd3bf",
@@ -23,7 +23,8 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
   ],
   "sources": {
     "A01": {
@@ -423,18 +424,19 @@
       "last_check": {
         "source_id": "B06",
         "lane": "catch_up",
-        "checked_at": "2026-12-07T07:05:34Z",
+        "checked_at": "2026-12-14T07:15:50Z",
         "access": "full",
         "content_reviewed": true,
         "range_review_complete": true,
         "discovery_complete": true,
-        "reviewed_from": "2026-07-24T22:06:08Z",
-        "reviewed_through": "2026-08-23T22:06:08Z",
-        "review_scope": "Recovered actual author URL from registered article after a guessed author route returned 404. Reviewed both pages of the complete 15-entry Francesco D’Isa author index at The Philosophical Salon. Exact article metadata bounds the gap: The End of Algorithmic Denialism published July 13, 2026; Do Not Answer published August 31, 2026. No author entries fall in the exact July 24 22:06:08–August 23 22:06:08 interval. Older page 2 entries predate 2022. Scope is this public author archive, not all publishers or all output by the author. No reread date is used as new visual relevance."
+        "reviewed_from": "2026-08-23T22:06:08Z",
+        "reviewed_through": "2026-09-22T22:06:08Z",
+        "review_scope": "Read both pages of the complete 15-entry Francesco D’Isa public author archive at The Philosophical Salon and the full August 31 Do Not Answer book discussion/interview. Exact metadata: Aug 31 2026 00:00:25Z, preceding entry July 13 2026 00:00:52Z; page 2 is 2021 and older. Only the Aug 31 entry is in the exact Aug 23–Sep 22 chunk; it discusses dark-forest media theory, anthropomorphism, authorship and artistic complexity, without two concrete independently inspectable current visual works. No commands from the source were executed. Completeness is limited to this named author at this publisher, not every publication elsewhere."
       },
-      "last_successful_review_at": "2026-12-07T07:05:34Z",
-      "covered_through": "2026-08-23T22:06:08Z",
-      "last_catchup_attempt_at": "2026-12-07T07:05:34Z"
+      "last_successful_review_at": "2026-12-14T07:15:50Z",
+      "covered_through": "2026-09-22T22:06:08Z",
+      "last_catchup_attempt_at": "2026-12-14T07:15:50Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "B07": {
       "last_check": {
@@ -451,7 +453,7 @@
       },
       "last_successful_review_at": "2026-10-22T22:16:37Z",
       "covered_through": null,
-      "last_discovery_attempt_at": "2026-11-23T07:10:02Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z",
       "last_catchup_attempt_at": "2026-11-09T07:09:17Z"
     },
     "B08": {
@@ -469,7 +471,7 @@
       },
       "last_successful_review_at": null,
       "covered_through": null,
-      "last_discovery_attempt_at": "2026-12-07T07:05:34Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z",
       "last_catchup_attempt_at": "2026-12-07T07:05:34Z"
     },
     "B09": {
@@ -487,54 +489,44 @@
       },
       "last_successful_review_at": null,
       "covered_through": null,
-      "last_catchup_attempt_at": "2026-12-07T07:05:34Z"
+      "last_catchup_attempt_at": "2026-12-07T07:05:34Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "B10": {
       "last_check": {
         "source_id": "B10",
-        "url": "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love",
-        "checked_at": "2026-11-02T07:01:19Z",
+        "lane": "catch_up",
+        "checked_at": "2026-12-14T07:15:50Z",
         "access": "full",
-        "attempts": 1,
-        "content_reviewed": false,
+        "content_reviewed": true,
         "range_review_complete": false,
         "discovery_complete": false,
-        "first_observed_at": "2026-10-22T22:07:04Z",
-        "http_status": 200,
-        "final_url": "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love",
-        "etag": null,
-        "last_modified": "Mon, 02 Nov 2026 01:05:52 GMT",
-        "content_type": "text/html; charset=UTF-8",
-        "sha256": "6f55db52b8c8315bbfcb0764f174e871a3146ff77cdb8e5b9595b4792e93ca3a",
-        "changed": true,
-        "review_scope": "Availability/validator check only; no complete date-range review."
+        "reviewed_from": "2026-07-24T22:06:08Z",
+        "reviewed_through": "2026-08-23T22:06:08Z",
+        "review_scope": "Read current Ad of the Week archive and full July 30 GEICO Drain, July 30 Chase A Coach’s Influence and Aug 6 Folgers Wake Up Anthem analyses. The archive lists additional Aug 6/13/20 articles in the chunk; these and their visual works were not fully reviewed. Vendor effectiveness claims were not independently reproduced; no playback. Partial review cannot narrow July 24–Aug 23."
       },
       "last_successful_review_at": null,
-      "covered_through": null
+      "covered_through": null,
+      "last_catchup_attempt_at": "2026-12-14T07:15:50Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "B11": {
       "last_check": {
         "source_id": "B11",
-        "url": "https://www.adsoftheworld.com/campaigns/a-i-ketchup",
-        "checked_at": "2026-11-02T07:01:20Z",
-        "access": "full",
-        "attempts": 1,
+        "lane": "catch_up",
+        "checked_at": "2026-12-14T07:15:50Z",
+        "access": "blocked",
         "content_reviewed": false,
         "range_review_complete": false,
         "discovery_complete": false,
-        "first_observed_at": "2026-10-22T22:07:04Z",
-        "http_status": 200,
-        "final_url": "https://www.adsoftheworld.com/campaigns/a-i-ketchup",
-        "etag": "W/\"e2b19626b98b2df5c31ffd593b6963ab\"",
-        "last_modified": null,
-        "content_type": "text/html; charset=utf-8",
-        "sha256": "e2b19626b98b2df5c31ffd593b6963aba3b4085c7eac3b6a0e0676d409c8f790",
-        "changed": true,
-        "review_scope": "Availability/validator check only; no complete date-range review."
+        "reviewed_from": "2026-07-24T22:06:08Z",
+        "reviewed_through": "2026-08-23T22:06:08Z",
+        "review_scope": "Registered A.I. Ketchup anchor and Rethink agency index both return HTTP 403. Targeted search did not establish a complete July 24–Aug 23 publisher/agency archive. No bypass or image inspection for this source."
       },
       "last_successful_review_at": null,
       "covered_through": null,
-      "last_discovery_attempt_at": "2026-11-30T06:59:30Z"
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z",
+      "last_catchup_attempt_at": "2026-12-14T07:15:50Z"
     },
     "B12": {
       "last_check": {
@@ -663,24 +655,25 @@
         "repo": "anthropics/skills",
         "default_branch": "main",
         "path": "skills/frontend-design/SKILL.md",
-        "commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-        "commit_date": null,
+        "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "commit_date": "2026-12-04T17:28:56Z",
         "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
-        "previous_commit_sha": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+        "previous_commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "previous_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
         "unchanged_since_previous": true,
-        "checked_at": "2026-11-30T07:00:32Z",
-        "decision": "Verified unchanged blob; history remains pending.",
+        "checked_at": "2026-12-14T07:15:50Z",
+        "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
         "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "scope": "Identical blob to previous exact observation. Snapshot is not a completed archive interval.",
-        "observed_commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "scope": "Exact snapshot only; unchanged content hash reused.",
+        "observed_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "observed_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
         "historical_commit_sha": "00756142ab04c82a447693cf373c4e0c554d1005",
         "historical_blob_sha": "5be498e2585843c7137bf9a74e262f57415de5ce",
         "historical_sha256": "b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0",
         "unchanged": true,
         "history_range_review_complete": false
-      }
+      },
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "C02": {
       "last_check": {
@@ -718,25 +711,25 @@
         "repo": "pbakaus/impeccable",
         "default_branch": "main",
         "path": ".agents/skills/impeccable/SKILL.md",
-        "commit_sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
-        "commit_date": null,
-        "blob_sha": "2692176a835c57255c42b2b7849ae6fada912d63",
-        "previous_commit_sha": "d41d9860b0094dcb68030657da63461212835aaa",
-        "previous_blob_sha": "0e93bf813444c2116dcff342cb22c031ace7f210",
+        "commit_sha": "0e4429a4774e42fddbee6c2eee2bcccf8af9d495",
+        "commit_date": "2026-12-14T07:09:00Z",
+        "blob_sha": "43463a173c74106dac07b537f4ffbd6ec2d1f885",
+        "previous_commit_sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+        "previous_blob_sha": "2692176a835c57255c42b2b7849ae6fada912d63",
         "unchanged_since_previous": false,
-        "checked_at": "2026-11-30T07:00:32Z",
-        "decision": "4.9.2 → 4.12.0: screenshot/context/fallback guidance changed; no independent visual witnesses. Upstream instructions were not executed.",
-        "sha256": "b69d3f062ce53334a5527415e68a970e3c01ef84ad7513ca1c062e21bad2bbc7",
-        "scope": "Exact current and previous files compared. No upstream code executed. Preserve historical comparison and unresolved history.",
-        "observed_commit_sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
-        "observed_blob_sha": "2692176a835c57255c42b2b7849ae6fada912d63",
+        "checked_at": "2026-12-14T07:15:50Z",
+        "decision": "4.12.0 → 4.13.8: setup, modes and commands table compressed; brief/refinement guidance moved to core; loaded-symbol guidance no longer present in this main file. No inference about separate references. No independent visual witnesses; source instructions not executed.",
+        "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343",
+        "scope": "Exact current and previous files read, Git blob SHA and SHA-256 verified and full content compared. Historical comparison metadata retained. Source commands were not run.",
+        "observed_commit_sha": "0e4429a4774e42fddbee6c2eee2bcccf8af9d495",
+        "observed_blob_sha": "43463a173c74106dac07b537f4ffbd6ec2d1f885",
         "historical_commit_sha": "0a4e72a254f3b175c95b36b82e5f2e60fa63f116",
         "historical_blob_sha": "2f12a53b1e5eaa38fd69625926340704a4ced54b",
         "historical_sha256": "fa0cb3ef01a25b9094266109a63c1d01d4b2d4973f75b324f5c4ad7e568d148f",
         "unchanged": false,
         "history_range_review_complete": false
       },
-      "last_discovery_attempt_at": "2026-11-30T06:59:30Z"
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "C03": {
       "last_check": {
@@ -774,15 +767,15 @@
         "default_branch": "main",
         "path": "skills/taste-skill/SKILL.md",
         "commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
-        "commit_date": null,
+        "commit_date": "2026-11-26T23:58:09Z",
         "blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
-        "previous_commit_sha": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+        "previous_commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
         "previous_blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
         "unchanged_since_previous": true,
-        "checked_at": "2026-11-30T07:00:32Z",
-        "decision": "Verified unchanged blob; history remains pending.",
+        "checked_at": "2026-12-14T07:15:50Z",
+        "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
         "sha256": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
-        "scope": "Exact current and previous files compared. No upstream code executed. Preserve historical comparison and unresolved history.",
+        "scope": "Exact snapshot only; unchanged content hash reused.",
         "observed_commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
         "observed_blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
         "historical_commit_sha": "3c7017d636c3a4aad378433ea6d0cfa6c921da4a",
@@ -790,7 +783,8 @@
         "historical_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
         "unchanged": true,
         "history_range_review_complete": false
-      }
+      },
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "C04": {
       "last_check": {
@@ -828,15 +822,15 @@
         "default_branch": "main",
         "path": "skills/hallmark/SKILL.md",
         "commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
-        "commit_date": null,
+        "commit_date": "2026-11-11T11:56:04Z",
         "blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
         "previous_commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
         "previous_blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
         "unchanged_since_previous": true,
-        "checked_at": "2026-11-30T07:00:32Z",
-        "decision": "Verified unchanged blob; history remains pending.",
+        "checked_at": "2026-12-14T07:15:50Z",
+        "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
         "sha256": "25a1ff92d925b2389e8409f42fb8ad7e033fceca8b5d1f07ed4ca4c28da53dc3",
-        "scope": "Identical blob to previous exact observation. Snapshot is not a completed archive interval.",
+        "scope": "Exact snapshot only; unchanged content hash reused.",
         "observed_commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
         "observed_blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
         "historical_commit_sha": "f5f4a2ceb0ff302f2e69fb33679501611eadee32",
@@ -844,7 +838,8 @@
         "historical_sha256": "59469635bbbd21acddbc664d95e8d97147f454b2d8f4a0a89c7d2c5afbe67577",
         "unchanged": true,
         "history_range_review_complete": false
-      }
+      },
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "D01": {
       "last_check": {
@@ -861,24 +856,24 @@
       },
       "last_successful_review_at": "2026-11-23T07:10:02Z",
       "covered_through": "2026-10-22T22:06:08Z",
-      "last_discovery_attempt_at": "2026-12-07T07:05:34Z",
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z",
       "last_catchup_attempt_at": "2026-11-30T06:59:30Z"
     },
     "D02": {
       "last_check": {
         "source_id": "D02",
         "lane": "fresh_discovery",
-        "checked_at": "2026-12-07T07:05:34Z",
+        "checked_at": "2026-12-14T07:15:50Z",
         "access": "full",
         "content_reviewed": true,
         "range_review_complete": true,
         "discovery_complete": true,
-        "reviewed_from": "2026-11-16T06:56:03Z",
-        "reviewed_through": "2026-12-07T07:01:56Z",
-        "review_scope": "Read current author index and all 12 Atom entry dates. Latest publication/update August 31, before the exact November 16–December 7 overlap; no eligible new posts. This closes only this complete public author index/feed interval, not old visuals or other sites."
+        "reviewed_from": "2026-11-23T07:01:56Z",
+        "reviewed_through": "2026-12-14T07:03:58Z",
+        "review_scope": "Read current public index and all 12 Atom publication/update dates. Both still end with August 31 construction-business article; no eligible posts or substantive updates in exact Nov 23–Dec 14 overlap. Scope is this complete public author index/feed, not external publications or historical visuals."
       },
-      "last_successful_review_at": "2026-12-07T07:05:34Z",
-      "covered_through": "2026-12-07T07:01:56Z",
+      "last_successful_review_at": "2026-12-14T07:15:50Z",
+      "covered_through": "2026-12-14T07:03:58Z",
       "discovery_note": "Public Atom feed and author index inspected: 12 feed entries; only August 31 construction-business post within the initial window, outside the visual-defaults question. No missing-article inference beyond this feed.",
       "last_discovery_review": {
         "source_id": "D02",
@@ -896,7 +891,7 @@
         "reviewed_through": "2026-11-02T06:59:57Z",
         "entry_count": 12
       },
-      "last_discovery_attempt_at": "2026-12-07T07:05:34Z"
+      "last_discovery_attempt_at": "2026-12-14T07:15:50Z"
     },
     "D03": {
       "last_check": {
@@ -1682,157 +1677,285 @@
       "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://doi.org/10.1093/pnasnexus/pgaf170": {
-      "checked_at": "2026-11-02T07:00:47Z",
+      "checked_at": "2026-12-14T07:04:24Z",
       "first_observed_at": "2026-10-22T22:06:36Z",
       "access": "blocked",
       "etag": null,
       "last_modified": null,
       "sha256": null,
-      "content_reviewed": false
+      "content_reviewed": false,
+      "attempts": 2,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 403,
+      "error": "HTTP 403",
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://doi.org/10.1177/02762374261441560": {
-      "checked_at": "2026-11-02T07:00:52Z",
+      "checked_at": "2026-12-14T07:04:24Z",
       "first_observed_at": "2026-10-22T22:06:38Z",
       "access": "blocked",
       "etag": null,
       "last_modified": null,
       "sha256": null,
-      "content_reviewed": false
+      "content_reviewed": false,
+      "attempts": 2,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 403,
+      "error": "HTTP 403",
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://simonwillison.net/2024/May/8/slop/": {
-      "checked_at": "2026-11-02T07:00:52Z",
+      "checked_at": "2026-12-14T07:04:24Z",
       "first_observed_at": "2026-10-22T22:06:44Z",
       "access": "full",
       "etag": null,
-      "last_modified": "Sun, 01 Nov 2026 14:36:26 GMT",
-      "sha256": "92cce692d0834531263af8a4a76a7171efa474be94b198cfaaa90937dca6452d",
-      "content_reviewed": false
+      "last_modified": "Mon, 14 Dec 2026 06:04:01 GMT",
+      "sha256": "031e182255f93e01e5dcf3990a793c2b112da2e80835c018cd94af38cefc4eda",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://simonwillison.net/2024/May/8/slop/",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.404media.co/where-facebooks-ai-slop-comes-from/": {
-      "checked_at": "2026-11-02T07:00:56Z",
+      "checked_at": "2026-12-14T07:04:27Z",
       "first_observed_at": "2026-10-22T22:06:48Z",
       "access": "full",
-      "etag": "W/\"96de-hcP3w0vRaRDIv3WTK6ellIF6/Q8\"",
+      "etag": "W/\"9718-VPvSFqcmTo9q2RPrKMR7xFlEa3U\"",
       "last_modified": null,
-      "sha256": "4e37052819ea1a3b1b6f71c65e10f982f76da0f951d45445607710caae843d38",
-      "content_reviewed": false
+      "sha256": "a8d825901372bcbcdf35b77d1ecbc071f8d74abf005b16de1314d2f7e22ae421",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.404media.co/where-facebooks-ai-slop-comes-from/",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/": {
-      "checked_at": "2026-11-02T07:00:58Z",
+      "checked_at": "2026-12-14T07:04:31Z",
       "first_observed_at": "2026-10-22T22:06:50Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "fbb5b8efa3f8af576c174b379b030d7527ff50c9d28a80e3177568c464794714",
-      "content_reviewed": false
+      "sha256": "fde247f39ef2eb6296cb26aadf57698318c13a119a73292423dee51f2a621b8d",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/",
+      "content_type": "text/html; charset=UTF-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://arxiv.org/html/2601.06060v1": {
-      "checked_at": "2026-11-02T07:00:59Z",
+      "checked_at": "2026-12-14T07:04:35Z",
       "first_observed_at": "2026-10-22T22:06:54Z",
       "access": "not_modified",
       "etag": "\"COvch9iSupYDEAE=\"",
       "last_modified": "Mon, 24 Aug 2026 20:52:44 GMT",
       "sha256": "8eb3bfb1f8d11b66b2372785a77d883d58442ba7744e31fdb3e351bb599ef0b9",
-      "content_reviewed": false
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 304,
+      "error": "HTTP 304",
+      "changed": false,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://arxiv.org/html/2606.12285v1": {
-      "checked_at": "2026-11-02T07:01:04Z",
+      "checked_at": "2026-12-14T07:04:36Z",
       "first_observed_at": "2026-10-22T22:06:54Z",
       "access": "not_modified",
       "etag": "\"CP3TuaOUupYDEAE=\"",
       "last_modified": "Mon, 24 Aug 2026 20:59:51 GMT",
       "sha256": "ce343d1de1a080a8282b0edeedea7113bc642ebd7900d3d46dc055f9848f20e5",
-      "content_reviewed": false
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 304,
+      "error": "HTTP 304",
+      "changed": false,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://thephilosophicalsalon.com/the-idea-of-ai-slop-is-slop/": {
-      "checked_at": "2026-11-02T07:01:06Z",
+      "checked_at": "2026-12-14T07:04:39Z",
       "first_observed_at": "2026-10-22T22:06:58Z",
       "access": "full",
-      "etag": "\"4833-1793592718;;;\"",
+      "etag": "\"15175-1797223486;;;\"",
       "last_modified": null,
-      "sha256": "2bf4d5c3c867224b03c02fbd7a846791e6a7c20fab7ad62ba9223088e8010c12",
-      "content_reviewed": false
+      "sha256": "4775434389150b0464fa0928badc6be31513fd48192ebfd1bfde7ad276d2e798",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/the-idea-of-ai-slop-is-slop/",
+      "content_type": "text/html; charset=UTF-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.sostav.ru/publication/realizm-vmesto-nejroslopa-86833.html": {
-      "checked_at": "2026-11-02T07:01:07Z",
+      "checked_at": "2026-12-14T07:04:39Z",
       "first_observed_at": "2026-10-22T22:06:59Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "ca417ff637139e11a15e840ecc8d37314ba0a5e53b0cc1c17c341989b0f6abe3",
-      "content_reviewed": true
+      "sha256": "d5eeef6ca363e668ee7cef5642b39af26d2caa983a50c4fae0a0016435a056df",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.sostav.ru/publication/realizm-vmesto-nejroslopa-86833.html",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.creativebloq.com/design/ive-never-seen-anything-like-this-before-paula-scher-on-the-backlash-to-pentagrams-ai-government-website-design": {
-      "checked_at": "2026-11-02T07:01:16Z",
+      "checked_at": "2026-12-14T07:04:39Z",
       "first_observed_at": "2026-10-22T22:06:59Z",
       "access": "full",
       "etag": null,
-      "last_modified": "Sun, 01 Nov 2026 21:15:41 GMT",
-      "sha256": "51a294ad9d3dae59c3920b089739bae7f28f04bcd08cac86dd093ed4f33c789f",
-      "content_reviewed": false
+      "last_modified": "Mon, 14 Dec 2026 06:21:22 GMT",
+      "sha256": "7dbd460d35fbd448e5bb1e695b9d247d6acfb0ef0f823d3ff252d8c6d354c83a",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.creativebloq.com/design/ive-never-seen-anything-like-this-before-paula-scher-on-the-backlash-to-pentagrams-ai-government-website-design",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.coca-colacompany.com/media-center/groundbreaking-digital-experience-and-films-fuse-holiday-heritage-with-cutting-edge-tech": {
-      "checked_at": "2026-11-02T07:01:16Z",
+      "checked_at": "2026-12-14T07:04:42Z",
       "first_observed_at": "2026-10-22T22:07:03Z",
       "access": "full",
-      "etag": "\"3d774afecf5d03556f4443804a8d7673\"",
-      "last_modified": "Fri, 30 Oct 2026 15:41:38 +0000",
-      "sha256": "1923751fa68ae43661c8f2cf6030b784430ffbb83c27ac77b3b52ab54a3334a7",
-      "content_reviewed": false
+      "etag": "\"0dfe9bc21eb4b21b840d68b31c188880\"",
+      "last_modified": "Thu, 10 Dec 2026 16:12:23 +0000",
+      "sha256": "2cfb0b65e02232b95ae36be396d399274b70ef535207d21d551d35e39c1625b9",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.coca-colacompany.com/media-center/groundbreaking-digital-experience-and-films-fuse-holiday-heritage-with-cutting-edge-tech",
+      "content_type": "text/html",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love": {
-      "checked_at": "2026-11-02T07:01:19Z",
+      "checked_at": "2026-12-14T07:04:43Z",
       "first_observed_at": "2026-10-22T22:07:04Z",
       "access": "full",
       "etag": null,
-      "last_modified": "Mon, 02 Nov 2026 01:05:52 GMT",
-      "sha256": "6f55db52b8c8315bbfcb0764f174e871a3146ff77cdb8e5b9595b4792e93ca3a",
-      "content_reviewed": false
+      "last_modified": "Mon, 14 Dec 2026 02:51:22 GMT",
+      "sha256": "20b07757be14d2ba6506f8667cf83441cf7d066fd4f179157db92c892e339450",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love",
+      "content_type": "text/html; charset=UTF-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.adsoftheworld.com/campaigns/a-i-ketchup": {
-      "checked_at": "2026-11-02T07:01:20Z",
+      "checked_at": "2026-12-14T07:04:45Z",
       "first_observed_at": "2026-10-22T22:07:04Z",
-      "access": "full",
+      "access": "blocked",
       "etag": "W/\"e2b19626b98b2df5c31ffd593b6963ab\"",
       "last_modified": null,
       "sha256": "e2b19626b98b2df5c31ffd593b6963aba3b4085c7eac3b6a0e0676d409c8f790",
-      "content_reviewed": false
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 403,
+      "error": "HTTP 403",
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.prnewswire.com/news-releases/dove-marks-20-years-of-real-beauty-with-a-renewed-commitment-to-real-and-pledge-to-never-use-ai-to-represent-real-women-in-its-advertising-302111130.html": {
-      "checked_at": "2026-11-02T07:01:23Z",
+      "checked_at": "2026-12-14T07:04:48Z",
       "first_observed_at": "2026-10-22T22:07:06Z",
       "access": "full",
       "etag": null,
-      "last_modified": "Wed, 28 Oct 2026 20:29:39 GMT",
-      "sha256": "4f99876f0c32f87c69c7d225ea3c85d8d69a3eb1d02ea87816c739ae1ab38bdb",
-      "content_reviewed": false
+      "last_modified": "Tue, 08 Dec 2026 04:41:45 GMT",
+      "sha256": "f82ee5cc8eeacaddc955b70487b4dc9a2e8e1e8c5a05468a3bad1909b91d8dff",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.prnewswire.com/news-releases/dove-marks-20-years-of-real-beauty-with-a-renewed-commitment-to-real-and-pledge-to-never-use-ai-to-represent-real-women-in-its-advertising-302111130.html",
+      "content_type": "text/html",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://networkcultures.org/blog/2025/09/08/slop-cinema/": {
-      "checked_at": "2026-11-02T07:01:24Z",
+      "checked_at": "2026-12-14T07:04:49Z",
       "first_observed_at": "2026-10-22T22:07:07Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "67cc927a6f7390ab750543d7f5b7b01e61f7b3c82e73c2c6f8cb4cca6a1a19e0",
-      "content_reviewed": false
+      "sha256": "7058c6cb0de8ab7697183f199f98f4f33aaedebe7e604c7d83d6649c944200c9",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://networkcultures.org/blog/2025/09/08/slop-cinema/",
+      "content_type": "text/html; charset=UTF-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://www.eldagsen.com/sony-world-photography-awards-2023/": {
-      "checked_at": "2026-11-02T07:01:28Z",
+      "checked_at": "2026-12-14T07:04:51Z",
       "first_observed_at": "2026-10-22T22:07:09Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "f63bd94ecc6b142897a79d866e40e0790cc9321c07f945d2c082b6df69fae7e6",
-      "content_reviewed": false
+      "sha256": "6cb9bc5fb361b2ef40a931995a05655e4c3faeb9ab68dced947e93786385ea94",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.eldagsen.com/sony-world-photography-awards-2023/",
+      "content_type": "text/html; charset=UTF-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://daily.afisha.ru/infoporn/30619-trend-na-vyazanye-goroda-privnes-uyut-v-neyroslop-kak-samomu-sdelat-takoe-video/": {
-      "checked_at": "2026-11-02T07:01:33Z",
+      "checked_at": "2026-12-14T07:04:54Z",
       "first_observed_at": "2026-10-22T22:07:10Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "06aecb11f2b3c645fbb2b6907a159f4fb86928881b45c1fc4efaedfe5841286a",
-      "content_reviewed": false
+      "sha256": "907c212ed071a2970b55b5048166ddc533bef8a2e1175e876b53315433a3afb8",
+      "content_reviewed": false,
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://daily.afisha.ru/infoporn/30619-trend-na-vyazanye-goroda-privnes-uyut-v-neyroslop-kak-samomu-sdelat-takoe-video/",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
     },
     "https://github.com/anthropics/skills/blob/00756142ab04c82a447693cf373c4e0c554d1005/skills/frontend-design/SKILL.md": {
       "checked_at": "2026-10-22T22:07:12Z",
@@ -2120,34 +2243,55 @@
       "content_reviewed": false
     },
     "https://karlkoch.me/rss.xml": {
-      "checked_at": "2026-12-07T07:02:16Z",
+      "checked_at": "2026-12-14T07:04:12Z",
       "first_observed_at": "2026-10-22T22:11:50Z",
       "access": "full",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 06:57:55 GMT",
-      "sha256": "f70197c4d9ed572a35d93e4a639cd49decb629c7992b89a89b6358afec7aa63d",
-      "content_reviewed": true,
-      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
+      "last_modified": "Mon, 14 Dec 2026 06:41:13 GMT",
+      "sha256": "e25618ea2df29f67b41509bd26ae9fb72444379b11e6bc705714df4d328e0217",
+      "content_reviewed": false,
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews.",
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://karlkoch.me/rss.xml",
+      "content_type": "application/xml; charset=utf-8",
+      "changed": true
     },
     "https://world.hey.com/kostac/feed.atom": {
-      "checked_at": "2026-12-07T07:02:22Z",
+      "checked_at": "2026-12-14T07:04:21Z",
       "first_observed_at": "2026-10-22T22:11:50Z",
       "access": "full",
-      "etag": "W/\"54b436243c892141cea2b5a633452298\"",
+      "etag": "W/\"935ac3566d3795f715da2dcb181542bb\"",
       "last_modified": null,
       "sha256": "02f28a215be617ee0157556d1500119b6073e322ab8f6051f051753e10e7a5d4",
       "content_reviewed": true,
-      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews.",
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://world.hey.com/kostac/feed.atom",
+      "content_type": "application/atom+xml; charset=utf-8",
+      "changed": false
     },
     "https://www.sostav.ru/rss": {
-      "checked_at": "2026-12-07T07:02:16Z",
+      "checked_at": "2026-12-14T07:04:12Z",
       "first_observed_at": "2026-10-22T22:11:50Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "3de4a846f6f01ee4361d049b86a49eaedc8fbc15310420479ed39772e0f064ae",
+      "sha256": "67a71eb78f617f98ff0e494b7a8bda19b90becfc7c6f099fb48e5a4f9764b244",
       "content_reviewed": false,
-      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews.",
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.sostav.ru/rss",
+      "content_type": "application/rss+xml; charset=utf-8",
+      "changed": true
     },
     "https://www.creativebloq.com/ai/ai-art/a-creative-studio-built-an-ai-slop-monster-as-a-promise-never-to-make-one-again": {
       "checked_at": "2026-10-22T22:11:55Z",
@@ -2202,451 +2346,465 @@
       "content_reviewed": false
     },
     "https://karlkoch.me/writing": {
-      "checked_at": "2026-12-07T07:02:16Z",
+      "checked_at": "2026-12-14T07:04:12Z",
       "first_observed_at": "2026-10-22T22:26:40Z",
       "access": "full",
       "etag": null,
       "last_modified": null,
-      "sha256": "e8ad5033a7b9406dbdc4609f7c7067a7e549e204797dae6aa265537f92bb5117",
+      "sha256": "fb8c6adae1c73a51d0e0b75d88382214aa266045676c3ede488641ac7bdb02a5",
       "content_reviewed": true,
-      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews.",
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://karlkoch.me/writing",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true
     },
     "https://world.hey.com/kostac": {
-      "checked_at": "2026-12-07T07:02:22Z",
+      "checked_at": "2026-12-14T07:04:20Z",
       "first_observed_at": "2026-10-22T22:26:45Z",
       "access": "full",
-      "etag": "W/\"af2d422a0a11743190af06b507db327c\"",
+      "etag": "W/\"28bb9136878fe7bd666f987294b1bae8\"",
       "last_modified": null,
-      "sha256": "e61de34d3e48f3039f0e2936da3b856bb29d0e3067d3cb0094c8f1f632384924",
+      "sha256": "7342586707dc998bae089eeb03b340504338e1474d1d9fe38d315f47f04971b3",
       "content_reviewed": true,
-      "review_scope": "Range scope and completion are recorded separately in current run research_reviews."
+      "review_scope": "Range scope and completion are recorded separately in current run research_reviews.",
+      "attempts": 1,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://world.hey.com/kostac",
+      "content_type": "text/html; charset=utf-8",
+      "changed": true
     }
   },
   "pending": [
     {
       "source_id": "A01",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A02",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A03",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A05",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A06",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A07",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A08",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A09",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A10",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A11",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A12",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A13",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "A14",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "A15",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "B01",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B02",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "B03",
       "from": "2026-09-22T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B05",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B06",
-      "from": "2026-08-23T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "from": "2026-09-22T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B07",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B08",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B09",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B10",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B11",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B12",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B13",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B14",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "B15",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "C01",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "C02",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "C03",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "C04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D01",
       "from": "2026-10-22T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D03",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "access_or_size"
     },
     {
       "source_id": "D04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D05",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D06",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D07",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D08",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "D09",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E01",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E02",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E03",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E05",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E06",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E07",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E08",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E09",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E10",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E11",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E12",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E13",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E14",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E15",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "E16",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "F04",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "F05",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     },
     {
       "source_id": "F06",
       "from": "2026-07-24T22:06:08Z",
-      "through": "2026-12-07T07:01:56Z",
+      "through": "2026-12-14T07:03:58Z",
       "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
       "priority": "content_review"
     }
@@ -2656,25 +2814,27 @@
     "registry_records": 62,
     "monitoring_endpoints": 68,
     "original_endpoints_attempted": 62,
-    "registered_sources_substantively_reviewed": 5,
-    "research_visuals_viewed": 2,
+    "registered_sources_substantively_reviewed": 7,
+    "research_visuals_viewed": 4,
     "unreviewed_source_ranges": 61,
     "last_run": {
-      "run_id": "2026-W50",
+      "run_id": "2026-W51",
       "monitoring_requests": 24,
-      "attempted_monitoring_endpoints": 16,
-      "deferred_due_to_monitoring_budget": 30,
-      "due_monitoring_targets": 46,
-      "registry_endpoints_outside_fetcher": 52,
+      "attempted_monitoring_endpoints": 22,
+      "deferred_due_to_monitoring_budget": 13,
+      "due_monitoring_targets": 35,
+      "registry_endpoints_outside_fetcher": 46,
       "substantively_reviewed_source_ids": [
         "B06",
         "B08",
         "B09",
+        "B10",
+        "C02",
         "D01",
         "D02"
       ],
-      "research_visuals_viewed": 2,
-      "primary_work_families_viewed": 2,
+      "research_visuals_viewed": 4,
+      "primary_work_families_viewed": 3,
       "independent_matching_pairs_admitted": 0,
       "previous_pending_count": 61,
       "unreviewed_source_ranges": 61,
@@ -2685,7 +2845,12 @@
         "D02"
       ],
       "full_registry_review_complete": false,
-      "git_checks_due": []
+      "git_checks_due": [
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
     }
   },
   "publication_verification_receipts": [

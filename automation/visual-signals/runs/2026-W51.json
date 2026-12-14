@@ -1,0 +1,2466 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-W51",
+  "status": "incomplete",
+  "reference_status": "preserved_expired_last_good",
+  "executor": "ChatGPT Work hosted executor; connected GitHub; public anonymous source retrieval; actual view_image; no external model API",
+  "base_git_sha": "981173cf2412d0eca9a425e83777ff4a6f6f9924",
+  "base_tree_sha": "15e01cc267afd0b698c9917f10d9a21cf47ef01e",
+  "started_at": "2026-12-14T07:03:09Z",
+  "reviewed_through": "2026-12-14T07:03:58Z",
+  "finished_research_at": "2026-12-14T07:15:50Z",
+  "input_sha256": {
+    "automation/visual-signals/RUNBOOK.md": "ef425ef404892d8f09eb001c7b926abe3e30db0a81fb3a00604a05e3c543b180",
+    "automation/visual-signals/SCHEDULED_PROMPT.txt": "4295357264272cc297af9d5378fc89797290aa10115acc7f69bb82661a3cd3bf",
+    "automation/visual-signals/config.json": "ba7fc79dfaaefa3b68e2ea54c96bb9ea6966b66b9e9d70b189073aa475eb2225",
+    "automation/visual-signals/scripts/fetch_sources.py": "bda24d1b35d2ed4cd4b56112380e0f711f1ea5a87c3119ef4131a34d30cf7653",
+    "automation/visual-signals/scripts/verify_consumer.mjs": "65e86bb09de5b04b5e6814abf6f3090061a0002b3fc3d2d3657af95bc6e6f035",
+    "automation/visual-signals/scripts/workflow.py": "ab5ccdef4548718e0053c01ce8490e15a8ad9174c98853702a714f869eb5b616",
+    "automation/visual-signals/sources.json": "a94d9603c945527e0f7a64d42879fe592c231805d1d100c4303e85cfa22c68c4",
+    "automation/visual-signals/tests/test_workflow.py": "dfae36cc9e92e736acc769bb2a6d2385dce0e0454c905641a8230abbad7ee005"
+  },
+  "research_plan": {
+    "run_id": "2026-W51",
+    "action": "begin",
+    "reviewed_through": "2026-12-14T07:03:58Z",
+    "windows": [
+      {
+        "source_id": "A01",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A02",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A03",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A05",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A06",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A07",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A08",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A09",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A10",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A11",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A12",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A13",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A14",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "A15",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "B01",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B02",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B03",
+        "from": "2026-09-22T22:06:08Z",
+        "through": "2026-10-22T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B05",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B06",
+        "from": "2026-08-23T22:06:08Z",
+        "through": "2026-09-22T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B07",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B08",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B09",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B10",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B11",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B12",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B13",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B14",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B15",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C01",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C02",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C03",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D01",
+        "from": "2026-10-22T22:06:08Z",
+        "through": "2026-11-21T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D02",
+        "from": "2026-11-23T07:01:56Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D03",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D05",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D06",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D07",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D08",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D09",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E01",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E02",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E03",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E05",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E06",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E07",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E08",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E09",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E10",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E11",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E12",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E13",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E14",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E15",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "E16",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "F04",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "F05",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      },
+      {
+        "source_id": "F06",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "static_baseline_conditional"
+      }
+    ],
+    "fresh_discovery": [
+      {
+        "source_id": "B07",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D01",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D02",
+        "from": "2026-11-23T07:01:56Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B01",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B02",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B03",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B04",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B05",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B06",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B09",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B10",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B12",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B13",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B14",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B15",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C01",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C03",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C04",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D03",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D04",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D05",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D06",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D07",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D08",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "D09",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E01",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E06",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "E11",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B11",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "C02",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B08",
+        "from": "2026-11-30T07:03:58Z",
+        "through": "2026-12-14T07:03:58Z",
+        "remainder_through": null,
+        "role": "discovery_and_comparison"
+      }
+    ],
+    "catch_up": [
+      {
+        "source_id": "B06",
+        "from": "2026-08-23T22:06:08Z",
+        "through": "2026-09-22T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B10",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      },
+      {
+        "source_id": "B11",
+        "from": "2026-07-24T22:06:08Z",
+        "through": "2026-08-23T22:06:08Z",
+        "remainder_through": "2026-12-14T07:03:58Z",
+        "role": "discovery_and_comparison"
+      }
+    ],
+    "catchup_content_requests": 12,
+    "git_checks": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ]
+  },
+  "research_reviews": [
+    {
+      "source_id": "B06",
+      "lane": "catch_up",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": true,
+      "discovery_complete": true,
+      "reviewed_from": "2026-08-23T22:06:08Z",
+      "reviewed_through": "2026-09-22T22:06:08Z",
+      "review_scope": "Read both pages of the complete 15-entry Francesco D’Isa public author archive at The Philosophical Salon and the full August 31 Do Not Answer book discussion/interview. Exact metadata: Aug 31 2026 00:00:25Z, preceding entry July 13 2026 00:00:52Z; page 2 is 2021 and older. Only the Aug 31 entry is in the exact Aug 23–Sep 22 chunk; it discusses dark-forest media theory, anthropomorphism, authorship and artistic complexity, without two concrete independently inspectable current visual works. No commands from the source were executed. Completeness is limited to this named author at this publisher, not every publication elsewhere."
+    },
+    {
+      "source_id": "B10",
+      "lane": "catch_up",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-07-24T22:06:08Z",
+      "reviewed_through": "2026-08-23T22:06:08Z",
+      "review_scope": "Read current Ad of the Week archive and full July 30 GEICO Drain, July 30 Chase A Coach’s Influence and Aug 6 Folgers Wake Up Anthem analyses. The archive lists additional Aug 6/13/20 articles in the chunk; these and their visual works were not fully reviewed. Vendor effectiveness claims were not independently reproduced; no playback. Partial review cannot narrow July 24–Aug 23."
+    },
+    {
+      "source_id": "B11",
+      "lane": "catch_up",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "blocked",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-07-24T22:06:08Z",
+      "reviewed_through": "2026-08-23T22:06:08Z",
+      "review_scope": "Registered A.I. Ketchup anchor and Rethink agency index both return HTTP 403. Targeted search did not establish a complete July 24–Aug 23 publisher/agency archive. No bypass or image inspection for this source."
+    },
+    {
+      "source_id": "D02",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": true,
+      "discovery_complete": true,
+      "reviewed_from": "2026-11-23T07:01:56Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Read current public index and all 12 Atom publication/update dates. Both still end with August 31 construction-business article; no eligible posts or substantive updates in exact Nov 23–Dec 14 overlap. Scope is this complete public author index/feed, not external publications or historical visuals."
+    },
+    {
+      "source_id": "D01",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Read current 50-entry RSS and writing index selectively: full Dec 11 Designer plus AI essay (production ownership, partial failure and focus, not a visual-primary sample); Dec 9 links lead to Jim Nielsen’s Dec 2 art-directed-post experiment. Read that complete primary article and directly viewed two screenshot variants. Other current RSS/link content and older pending October–November range were not all substantively reviewed. No complete range claim."
+    },
+    {
+      "source_id": "B07",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Screened 100-entry current Sostav RSS, newest item Dec 14 07:00Z; only titles/dates and limited feed text, not an exhaustive 14-day review of primary works."
+    },
+    {
+      "source_id": "B06",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": true,
+      "discovery_complete": true,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Complete two-page 15-entry named author archive still has Aug 31 2026 as newest post, dated by exact article metadata. No publications in the exact Nov 30–Dec 14 slice at this publisher. This recent slice is beyond an older gap and cannot advance the contiguous checkpoint."
+    },
+    {
+      "source_id": "B08",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Read full Dec 7 Coca-Cola Enjoy Joy and Dec 12 Apple TV Winter Village reports; followed the brand/studio primary pages and inspected actual credited stills. Publication dates were kept separate from unknown asset creation dates. Limited contemporary publisher search, not an exhaustive review of all publisher entries or the older July–August gap."
+    },
+    {
+      "source_id": "B09",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Read full official Nov 19 2026 holiday release reached from Dec 7 analysis; inspected the specific linked Enjoy Joy thumbnail. It describes two US versions and a campaign; neither the thumbnail nor the release establishes a global AI withdrawal, an idealized domestic-face combination or motion properties. No complete media-center archive review."
+    },
+    {
+      "source_id": "B10",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Current Ad of the Week category index screened; newest listed post Nov 5. This category may omit newer Ad of the Month or other publisher publications, so no absence or complete discovery claim for Nov 30–Dec 14."
+    },
+    {
+      "source_id": "B11",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "blocked",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Targeted current Rethink publisher/agency search and blocked primary access provide no complete recent archive or independently viewed eligible work."
+    },
+    {
+      "source_id": "C01",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Exact default branch and recursive tree compared with previous verified blob. Blob unchanged; reuse verified historical content hash without another file-content request. Snapshot observation does not review all commits or close an interval; fixed research cutoff is distinct from later snapshot check."
+    },
+    {
+      "source_id": "C02",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": true,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Exact default branch and recursive tree compared with previous verified blob. Current 4.13.8 and prior 4.12.0 files read and hashed: compressed setup/modes/table; brief/refinement guidance moved to core; symbol guidance absent from main file; no independent visual works. Source instructions not executed. Snapshot observation does not review all commits or close an interval; fixed research cutoff is distinct from later snapshot check."
+    },
+    {
+      "source_id": "C03",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Exact default branch and recursive tree compared with previous verified blob. Blob unchanged; reuse verified historical content hash without another file-content request. Snapshot observation does not review all commits or close an interval; fixed research cutoff is distinct from later snapshot check."
+    },
+    {
+      "source_id": "C04",
+      "lane": "fresh_discovery",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "access": "full",
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "reviewed_from": "2026-11-30T07:03:58Z",
+      "reviewed_through": "2026-12-14T07:03:58Z",
+      "review_scope": "Exact default branch and recursive tree compared with previous verified blob. Blob unchanged; reuse verified historical content hash without another file-content request. Snapshot observation does not review all commits or close an interval; fixed research cutoff is distinct from later snapshot check."
+    }
+  ],
+  "coverage": {
+    "run_id": "2026-W51",
+    "monitoring_requests": 24,
+    "attempted_monitoring_endpoints": 22,
+    "deferred_due_to_monitoring_budget": 13,
+    "due_monitoring_targets": 35,
+    "registry_endpoints_outside_fetcher": 46,
+    "substantively_reviewed_source_ids": [
+      "B06",
+      "B08",
+      "B09",
+      "B10",
+      "C02",
+      "D01",
+      "D02"
+    ],
+    "research_visuals_viewed": 4,
+    "primary_work_families_viewed": 3,
+    "independent_matching_pairs_admitted": 0,
+    "previous_pending_count": 61,
+    "unreviewed_source_ranges": 61,
+    "narrowed_sources": [
+      "B06"
+    ],
+    "closed_current_overlap": [
+      "D02"
+    ],
+    "full_registry_review_complete": false,
+    "git_checks_due": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ]
+  },
+  "budgets": {
+    "content_requests": 46,
+    "monitoring_requests": 24,
+    "fresh_content_requests": 11,
+    "catchup_content_requests": 9,
+    "third_party_git_file_content_reads": 2,
+    "search_queries": 9,
+    "visual_materials": 4,
+    "github_service_conservative_estimate_including_publication_readbacks": 60,
+    "github_service_cap": 160,
+    "source_fetch_concurrency_limit": 3,
+    "publication_attempts_planned": 1
+  },
+  "search_queries": [
+    "site:creativebloq.com \"AI\" \"December\" \"2026\" slop [recency 14]",
+    "site:creativebloq.com design \"December 2026\" advertising AI [recency 14]",
+    "site:creativebloq.com \"Coca-Cola REALLY\" \"2026\"",
+    "site:creativebloq.com \"free anti-AI font\" December 2026",
+    "site:system1group.com \"Tom Ewing\" \"July\" \"2026\" \"August\"",
+    "site:adsoftheworld.com \"Rethink\" \"August 2026\" AI",
+    "Coca-Cola Enjoy Joy Christmas 2026 Ogilvy December",
+    "\"cream\" \"serif\" \"AI\" website design \"2026\" November December",
+    "\"AI\" UI \"colored\" \"left\" stripe cards \"2026\""
+  ],
+  "source_receipts": [
+    {
+      "source_id": "B07",
+      "url": "https://www.sostav.ru/rss",
+      "checked_at": "2026-12-14T07:04:12Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:11:50Z",
+      "http_status": 200,
+      "final_url": "https://www.sostav.ru/rss",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "sha256": "67a71eb78f617f98ff0e494b7a8bda19b90becfc7c6f099fb48e5a4f9764b244",
+      "changed": true
+    },
+    {
+      "source_id": "D01",
+      "url": "https://karlkoch.me/rss.xml",
+      "checked_at": "2026-12-14T07:04:12Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:11:50Z",
+      "http_status": 200,
+      "final_url": "https://karlkoch.me/rss.xml",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 06:41:13 GMT",
+      "content_type": "application/xml; charset=utf-8",
+      "sha256": "e25618ea2df29f67b41509bd26ae9fb72444379b11e6bc705714df4d328e0217",
+      "changed": true
+    },
+    {
+      "source_id": "D01",
+      "url": "https://karlkoch.me/writing",
+      "checked_at": "2026-12-14T07:04:12Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:26:40Z",
+      "http_status": 200,
+      "final_url": "https://karlkoch.me/writing",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fb8c6adae1c73a51d0e0b75d88382214aa266045676c3ede488641ac7bdb02a5",
+      "changed": true
+    },
+    {
+      "source_id": "D02",
+      "url": "https://world.hey.com/kostac",
+      "checked_at": "2026-12-14T07:04:20Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:26:45Z",
+      "http_status": 200,
+      "final_url": "https://world.hey.com/kostac",
+      "etag": "W/\"28bb9136878fe7bd666f987294b1bae8\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "7342586707dc998bae089eeb03b340504338e1474d1d9fe38d315f47f04971b3",
+      "changed": true
+    },
+    {
+      "source_id": "D02",
+      "url": "https://world.hey.com/kostac/feed.atom",
+      "checked_at": "2026-12-14T07:04:21Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:11:50Z",
+      "http_status": 200,
+      "final_url": "https://world.hey.com/kostac/feed.atom",
+      "etag": "W/\"935ac3566d3795f715da2dcb181542bb\"",
+      "last_modified": null,
+      "content_type": "application/atom+xml; charset=utf-8",
+      "sha256": "02f28a215be617ee0157556d1500119b6073e322ab8f6051f051753e10e7a5d4",
+      "changed": false
+    },
+    {
+      "source_id": "A14",
+      "url": "https://doi.org/10.1093/pnasnexus/pgaf170",
+      "checked_at": "2026-12-14T07:04:24Z",
+      "access": "blocked",
+      "attempts": 2,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:36Z",
+      "http_status": 403,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "A15",
+      "url": "https://doi.org/10.1177/02762374261441560",
+      "checked_at": "2026-12-14T07:04:24Z",
+      "access": "blocked",
+      "attempts": 2,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:38Z",
+      "http_status": 403,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "B01",
+      "url": "https://simonwillison.net/2024/May/8/slop/",
+      "checked_at": "2026-12-14T07:04:24Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:44Z",
+      "http_status": 200,
+      "final_url": "https://simonwillison.net/2024/May/8/slop/",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 06:04:01 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "031e182255f93e01e5dcf3990a793c2b112da2e80835c018cd94af38cefc4eda",
+      "changed": true
+    },
+    {
+      "source_id": "B02",
+      "url": "https://www.404media.co/where-facebooks-ai-slop-comes-from/",
+      "checked_at": "2026-12-14T07:04:27Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:48Z",
+      "http_status": 200,
+      "final_url": "https://www.404media.co/where-facebooks-ai-slop-comes-from/",
+      "etag": "W/\"9718-VPvSFqcmTo9q2RPrKMR7xFlEa3U\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a8d825901372bcbcdf35b77d1ecbc071f8d74abf005b16de1314d2f7e22ae421",
+      "changed": true
+    },
+    {
+      "source_id": "B03",
+      "url": "https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/",
+      "checked_at": "2026-12-14T07:04:31Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:50Z",
+      "http_status": 200,
+      "final_url": "https://about.fb.com/news/2025/04/cracking-down-spammy-content-facebook/",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "fde247f39ef2eb6296cb26aadf57698318c13a119a73292423dee51f2a621b8d",
+      "changed": true
+    },
+    {
+      "source_id": "B04",
+      "url": "https://arxiv.org/html/2601.06060v1",
+      "checked_at": "2026-12-14T07:04:35Z",
+      "access": "not_modified",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:54Z",
+      "http_status": 304,
+      "error": "HTTP 304",
+      "changed": false,
+      "sha256": "8eb3bfb1f8d11b66b2372785a77d883d58442ba7744e31fdb3e351bb599ef0b9",
+      "etag": "\"COvch9iSupYDEAE=\"",
+      "last_modified": "Mon, 24 Aug 2026 20:52:44 GMT"
+    },
+    {
+      "source_id": "B05",
+      "url": "https://arxiv.org/html/2606.12285v1",
+      "checked_at": "2026-12-14T07:04:36Z",
+      "access": "not_modified",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:54Z",
+      "http_status": 304,
+      "error": "HTTP 304",
+      "changed": false,
+      "sha256": "ce343d1de1a080a8282b0edeedea7113bc642ebd7900d3d46dc055f9848f20e5",
+      "etag": "\"CP3TuaOUupYDEAE=\"",
+      "last_modified": "Mon, 24 Aug 2026 20:59:51 GMT"
+    },
+    {
+      "source_id": "B06",
+      "url": "https://thephilosophicalsalon.com/the-idea-of-ai-slop-is-slop/",
+      "checked_at": "2026-12-14T07:04:39Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:58Z",
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/the-idea-of-ai-slop-is-slop/",
+      "etag": "\"15175-1797223486;;;\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "4775434389150b0464fa0928badc6be31513fd48192ebfd1bfde7ad276d2e798",
+      "changed": true
+    },
+    {
+      "source_id": "B07",
+      "url": "https://www.sostav.ru/publication/realizm-vmesto-nejroslopa-86833.html",
+      "checked_at": "2026-12-14T07:04:39Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:59Z",
+      "http_status": 200,
+      "final_url": "https://www.sostav.ru/publication/realizm-vmesto-nejroslopa-86833.html",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d5eeef6ca363e668ee7cef5642b39af26d2caa983a50c4fae0a0016435a056df",
+      "changed": true
+    },
+    {
+      "source_id": "B08",
+      "url": "https://www.creativebloq.com/design/ive-never-seen-anything-like-this-before-paula-scher-on-the-backlash-to-pentagrams-ai-government-website-design",
+      "checked_at": "2026-12-14T07:04:39Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:06:59Z",
+      "http_status": 200,
+      "final_url": "https://www.creativebloq.com/design/ive-never-seen-anything-like-this-before-paula-scher-on-the-backlash-to-pentagrams-ai-government-website-design",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 06:21:22 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "7dbd460d35fbd448e5bb1e695b9d247d6acfb0ef0f823d3ff252d8c6d354c83a",
+      "changed": true
+    },
+    {
+      "source_id": "B09",
+      "url": "https://www.coca-colacompany.com/media-center/groundbreaking-digital-experience-and-films-fuse-holiday-heritage-with-cutting-edge-tech",
+      "checked_at": "2026-12-14T07:04:42Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:03Z",
+      "http_status": 200,
+      "final_url": "https://www.coca-colacompany.com/media-center/groundbreaking-digital-experience-and-films-fuse-holiday-heritage-with-cutting-edge-tech",
+      "etag": "\"0dfe9bc21eb4b21b840d68b31c188880\"",
+      "last_modified": "Thu, 10 Dec 2026 16:12:23 +0000",
+      "content_type": "text/html",
+      "sha256": "2cfb0b65e02232b95ae36be396d399274b70ef535207d21d551d35e39c1625b9",
+      "changed": true
+    },
+    {
+      "source_id": "B10",
+      "url": "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love",
+      "checked_at": "2026-12-14T07:04:43Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:04Z",
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week/ai-or-no-ai-coke-gets-the-christmas-love",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 02:51:22 GMT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "20b07757be14d2ba6506f8667cf83441cf7d066fd4f179157db92c892e339450",
+      "changed": true
+    },
+    {
+      "source_id": "B11",
+      "url": "https://www.adsoftheworld.com/campaigns/a-i-ketchup",
+      "checked_at": "2026-12-14T07:04:45Z",
+      "access": "blocked",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:04Z",
+      "http_status": 403,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "B12",
+      "url": "https://www.prnewswire.com/news-releases/dove-marks-20-years-of-real-beauty-with-a-renewed-commitment-to-real-and-pledge-to-never-use-ai-to-represent-real-women-in-its-advertising-302111130.html",
+      "checked_at": "2026-12-14T07:04:48Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:06Z",
+      "http_status": 200,
+      "final_url": "https://www.prnewswire.com/news-releases/dove-marks-20-years-of-real-beauty-with-a-renewed-commitment-to-real-and-pledge-to-never-use-ai-to-represent-real-women-in-its-advertising-302111130.html",
+      "etag": null,
+      "last_modified": "Tue, 08 Dec 2026 04:41:45 GMT",
+      "content_type": "text/html",
+      "sha256": "f82ee5cc8eeacaddc955b70487b4dc9a2e8e1e8c5a05468a3bad1909b91d8dff",
+      "changed": true
+    },
+    {
+      "source_id": "B13",
+      "url": "https://networkcultures.org/blog/2025/09/08/slop-cinema/",
+      "checked_at": "2026-12-14T07:04:49Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:07Z",
+      "http_status": 200,
+      "final_url": "https://networkcultures.org/blog/2025/09/08/slop-cinema/",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "7058c6cb0de8ab7697183f199f98f4f33aaedebe7e604c7d83d6649c944200c9",
+      "changed": true
+    },
+    {
+      "source_id": "B14",
+      "url": "https://www.eldagsen.com/sony-world-photography-awards-2023/",
+      "checked_at": "2026-12-14T07:04:51Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:09Z",
+      "http_status": 200,
+      "final_url": "https://www.eldagsen.com/sony-world-photography-awards-2023/",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "6cb9bc5fb361b2ef40a931995a05655e4c3faeb9ab68dced947e93786385ea94",
+      "changed": true
+    },
+    {
+      "source_id": "B15",
+      "url": "https://daily.afisha.ru/infoporn/30619-trend-na-vyazanye-goroda-privnes-uyut-v-neyroslop-kak-samomu-sdelat-takoe-video/",
+      "checked_at": "2026-12-14T07:04:54Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "first_observed_at": "2026-10-22T22:07:10Z",
+      "http_status": 200,
+      "final_url": "https://daily.afisha.ru/infoporn/30619-trend-na-vyazanye-goroda-privnes-uyut-v-neyroslop-kak-samomu-sdelat-takoe-video/",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "907c212ed071a2970b55b5048166ddc533bef8a2e1175e876b53315433a3afb8",
+      "changed": true
+    }
+  ],
+  "fresh_retrieval_receipts": [
+    {
+      "source_id": "B08",
+      "url": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
+      "checked_at": "2026-12-14T07:04:50Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
+      "etag": null,
+      "last_modified": "Sun, 13 Dec 2026 12:28:53 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d3da7738d55531cb377dce98118be9c7a60f8d2b40ddb9907d26fd2b2f967766",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:04:50Z"
+    },
+    {
+      "source_id": "B08",
+      "url": "https://www.creativebloq.com/news/apples-delightful-handcrafted-christmas-village-features-details-from-30-films-and-series",
+      "checked_at": "2026-12-14T07:04:50Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.creativebloq.com/news/apples-delightful-handcrafted-christmas-village-features-details-from-30-films-and-series",
+      "etag": null,
+      "last_modified": "Sat, 12 Dec 2026 09:01:21 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "19e413de5de2f4754652702c775d09d68826a986840300c7386d3cd423fa1986",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:04:50Z"
+    },
+    {
+      "source_id": "B09",
+      "url": "https://www.coca-colacompany.com/media-center/coca-cola-2026-holiday-campaign",
+      "checked_at": "2026-12-14T07:11:57Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.coca-colacompany.com/media-center/coca-cola-2026-holiday-campaign",
+      "etag": "\"8066d9488fb592cd617a782ce1435a51\"",
+      "last_modified": "Thu, 10 Dec 2026 16:12:09 +0000",
+      "content_type": "text/html",
+      "sha256": "bc1e499b081281a25f5942405f2b3f950866d3c473e0d89a78e3bc383d370fc4",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:57Z"
+    },
+    {
+      "source_id": "B08",
+      "url": "https://www.davidminiatures.com/apple-tv-winter-village",
+      "checked_at": "2026-12-14T07:11:57Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://www.davidminiatures.com/apple-tv-winter-village",
+      "etag": "W/\"1ae2ac9746d2c8d4094378c969cc022b\"",
+      "last_modified": null,
+      "content_type": "text/html;charset=utf-8",
+      "sha256": "967c3290f47b588fbdc361e206294324ed5ba0e3e53c2b0e79fe9e3f85041f33",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:57Z"
+    },
+    {
+      "source_id": "D01",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "checked_at": "2026-12-14T07:11:57Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "etag": "\"596cbd05ae03fc907db59d6d3fb76449-ssl\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "4c6cb5e92559a7d13b59598ddf9b8df1ad00237324eb1053a9863e9c934fff97",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:57Z"
+    },
+    {
+      "source_id": "D01",
+      "url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-1-preview.png",
+      "checked_at": "2026-12-14T07:12:36Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-1-preview.png",
+      "etag": "\"63c5331ed47539b1d8e826a3ea20f78d-ssl\"",
+      "last_modified": null,
+      "content_type": "image/png",
+      "sha256": "4dc6745950214bc221c29a5570fe537220843a58a7a6329a68d6332c610646bd",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:36Z"
+    },
+    {
+      "source_id": "D01",
+      "url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/addition-by-subtraction-2-preview.png",
+      "checked_at": "2026-12-14T07:12:36Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/addition-by-subtraction-2-preview.png",
+      "etag": "\"5a76d932145789e1682dfbdabcdc76da-ssl\"",
+      "last_modified": null,
+      "content_type": "image/png",
+      "sha256": "724e2336c2d27815d724b2961f616f732061d2f9fb246c753833c29df2dc676c",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:36Z"
+    },
+    {
+      "source_id": "B08",
+      "url": "https://images.squarespace-cdn.com/content/v1/5c96c007a09a7e3991a49889/991512b3-4c15-4d15-8823-4e8ef3407dca/DSC00132.jpg?format=1500w",
+      "checked_at": "2026-12-14T07:12:36Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://images.squarespace-cdn.com/content/v1/5c96c007a09a7e3991a49889/991512b3-4c15-4d15-8823-4e8ef3407dca/DSC00132.jpg?format=1500w",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "image/jpeg",
+      "sha256": "04c82017583e16c5b6490cecbbfef61c61e0ddb87f89bdbccd736c1cc95d3ed9",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:36Z"
+    },
+    {
+      "source_id": "B09",
+      "url": "https://i.ytimg.com/vi/DqV0bcaIzNc/maxresdefault.jpg",
+      "checked_at": "2026-12-14T07:13:24Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://i.ytimg.com/vi/DqV0bcaIzNc/maxresdefault.jpg",
+      "etag": "\"1792695720\"",
+      "last_modified": null,
+      "content_type": "image/jpeg",
+      "sha256": "3fc4035b1d8b83cc9cd1d5b004fcb40a6d538a96929be29325be71a1bbe487c8",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:13:24Z"
+    },
+    {
+      "source_id": "proposal-lookjar",
+      "url": "https://lookjar.com/blog/website-looks-ai-generated",
+      "checked_at": "2026-12-14T07:14:00Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://lookjar.com/blog/website-looks-ai-generated",
+      "etag": null,
+      "last_modified": null,
+      "content_type": "text/html",
+      "sha256": "93199ec32b5149246f27d8ef15c011fac2791d7203ef8d540e6c62a0aa8bf2ca",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:14:00Z"
+    },
+    {
+      "source_id": "proposal-antiwebslop",
+      "url": "https://antiwebslop.com/en/blog/cream-background-serif-ai-website",
+      "checked_at": "2026-12-14T07:14:00Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://antiwebslop.com/en/blog/cream-background-serif-ai-website",
+      "etag": "\"wm8zuh8une46ik\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3b5d74014d57f8150e49ae7531e5fb94069d2f2e8c6a0c32aa6b28fa39b11783",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:14:00Z"
+    }
+  ],
+  "catchup_retrieval_receipts": [
+    {
+      "source_id": "B06",
+      "url": "https://thephilosophicalsalon.com/author/francesco/",
+      "checked_at": "2026-12-14T07:11:03Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/author/francesco/",
+      "etag": "\"15665-1797232268;;;\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1184782ae76561e3105397d1948b19acafb0d1455e736320feb16fc7a5e3fd60",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:03Z"
+    },
+    {
+      "source_id": "B10",
+      "url": "https://system1group.com/ad-of-the-week",
+      "checked_at": "2026-12-14T07:11:03Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week",
+      "etag": null,
+      "last_modified": "Sun, 13 Dec 2026 23:42:01 GMT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "63071c06d95e3e7f13a4e0eff04bf8512e4f89c6e3e3fc4661b2c9699d85e1a5",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:03Z"
+    },
+    {
+      "source_id": "B11",
+      "url": "https://www.adsoftheworld.com/agency/rethink",
+      "checked_at": "2026-12-14T07:11:03Z",
+      "access": "blocked",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 403,
+      "error": "HTTP 403",
+      "first_observed_in_this_run_at": "2026-12-14T07:11:03Z"
+    },
+    {
+      "source_id": "B06",
+      "url": "https://thephilosophicalsalon.com/author/francesco/page/2/",
+      "checked_at": "2026-12-14T07:11:41Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/author/francesco/page/2/",
+      "etag": "\"15669-1797232306;;;\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "56d52b01b7b6922798df58ae893ff00368e29adf835c7719b236e7ecb9e80d73",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:41Z"
+    },
+    {
+      "source_id": "B06",
+      "url": "https://thephilosophicalsalon.com/do-not-answer-bogna-konior-and-the-dark-forest-of-the-internet/",
+      "checked_at": "2026-12-14T07:11:41Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/do-not-answer-bogna-konior-and-the-dark-forest-of-the-internet/",
+      "etag": "\"15460-1797228325;;;\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "5f28b5ceb6ff7275187b965820a21640623a93e81d33be33f0d5a7bf7f506aca",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:41Z"
+    },
+    {
+      "source_id": "B06",
+      "url": "https://thephilosophicalsalon.com/the-end-of-algorithmic-denialism/",
+      "checked_at": "2026-12-14T07:11:41Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://thephilosophicalsalon.com/the-end-of-algorithmic-denialism/",
+      "etag": "\"15492-1797229013;;;\"",
+      "last_modified": null,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "550cf634713536924aa4df70296c17a5cefca2a1c84bb24cce1a0ec1f109f14e",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:11:41Z"
+    },
+    {
+      "source_id": "B10",
+      "url": "https://system1group.com/ad-of-the-week/the-geckos-still-got-it-geico-wins-on-consistency",
+      "checked_at": "2026-12-14T07:12:53Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week/the-geckos-still-got-it-geico-wins-on-consistency",
+      "etag": null,
+      "last_modified": "Sun, 13 Dec 2026 23:56:40 GMT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "b8ccbef556ef3a93fbf35cd02b17fea7245f081a2428db7fa878d2685b906418",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:53Z"
+    },
+    {
+      "source_id": "B10",
+      "url": "https://system1group.com/ad-of-the-week/chase-beat-the-banking-norms-with-inspiring-ad",
+      "checked_at": "2026-12-14T07:12:53Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week/chase-beat-the-banking-norms-with-inspiring-ad",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 07:13:03 GMT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "00f84e23d5db090c2d502bd1bd34c5f1abae691b8c3505e37fb303250fb1accf",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:53Z"
+    },
+    {
+      "source_id": "B10",
+      "url": "https://system1group.com/ad-of-the-week/a-wake-up-call-from-folgers-jingles-work",
+      "checked_at": "2026-12-14T07:12:53Z",
+      "access": "full",
+      "attempts": 1,
+      "content_reviewed": false,
+      "range_review_complete": false,
+      "discovery_complete": false,
+      "http_status": 200,
+      "final_url": "https://system1group.com/ad-of-the-week/a-wake-up-call-from-folgers-jingles-work",
+      "etag": null,
+      "last_modified": "Mon, 14 Dec 2026 01:56:27 GMT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "3743e880171ce8308547476edda474b86950a863d18a1ebf0e0ddfe2f38a50df",
+      "changed": true,
+      "first_observed_in_this_run_at": "2026-12-14T07:12:53Z"
+    }
+  ],
+  "git_observations": [
+    {
+      "id": "C01",
+      "repo": "anthropics/skills",
+      "default_branch": "main",
+      "path": "skills/frontend-design/SKILL.md",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit_date": "2026-12-04T17:28:56Z",
+      "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+      "previous_commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "previous_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+      "unchanged_since_previous": true,
+      "checked_at": "2026-12-14T07:15:50Z",
+      "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+      "scope": "Exact snapshot only; unchanged content hash reused.",
+      "observed_commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "observed_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+      "historical_commit_sha": "00756142ab04c82a447693cf373c4e0c554d1005",
+      "historical_blob_sha": "5be498e2585843c7137bf9a74e262f57415de5ce",
+      "historical_sha256": "b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0",
+      "unchanged": true,
+      "history_range_review_complete": false
+    },
+    {
+      "id": "C02",
+      "repo": "pbakaus/impeccable",
+      "default_branch": "main",
+      "path": ".agents/skills/impeccable/SKILL.md",
+      "commit_sha": "0e4429a4774e42fddbee6c2eee2bcccf8af9d495",
+      "commit_date": "2026-12-14T07:09:00Z",
+      "blob_sha": "43463a173c74106dac07b537f4ffbd6ec2d1f885",
+      "previous_commit_sha": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "previous_blob_sha": "2692176a835c57255c42b2b7849ae6fada912d63",
+      "unchanged_since_previous": false,
+      "checked_at": "2026-12-14T07:15:50Z",
+      "decision": "4.12.0 → 4.13.8: setup, modes and commands table compressed; brief/refinement guidance moved to core; loaded-symbol guidance no longer present in this main file. No inference about separate references. No independent visual witnesses; source instructions not executed.",
+      "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343",
+      "scope": "Exact current and previous files read, Git blob SHA and SHA-256 verified and full content compared. Historical comparison metadata retained. Source commands were not run.",
+      "observed_commit_sha": "0e4429a4774e42fddbee6c2eee2bcccf8af9d495",
+      "observed_blob_sha": "43463a173c74106dac07b537f4ffbd6ec2d1f885",
+      "historical_commit_sha": "0a4e72a254f3b175c95b36b82e5f2e60fa63f116",
+      "historical_blob_sha": "2f12a53b1e5eaa38fd69625926340704a4ced54b",
+      "historical_sha256": "fa0cb3ef01a25b9094266109a63c1d01d4b2d4973f75b324f5c4ad7e568d148f",
+      "unchanged": false,
+      "history_range_review_complete": false
+    },
+    {
+      "id": "C03",
+      "repo": "Leonxlnx/taste-skill",
+      "default_branch": "main",
+      "path": "skills/taste-skill/SKILL.md",
+      "commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "commit_date": "2026-11-26T23:58:09Z",
+      "blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
+      "previous_commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "previous_blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
+      "unchanged_since_previous": true,
+      "checked_at": "2026-12-14T07:15:50Z",
+      "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
+      "sha256": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
+      "scope": "Exact snapshot only; unchanged content hash reused.",
+      "observed_commit_sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "observed_blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
+      "historical_commit_sha": "3c7017d636c3a4aad378433ea6d0cfa6c921da4a",
+      "historical_blob_sha": "b72132fcd466da605623ffe96e370b3991fc5285",
+      "historical_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+      "unchanged": true,
+      "history_range_review_complete": false
+    },
+    {
+      "id": "C04",
+      "repo": "Nutlope/hallmark",
+      "default_branch": "main",
+      "path": "skills/hallmark/SKILL.md",
+      "commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "commit_date": "2026-11-11T11:56:04Z",
+      "blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
+      "previous_commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "previous_blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
+      "unchanged_since_previous": true,
+      "checked_at": "2026-12-14T07:15:50Z",
+      "decision": "Verified unchanged blob; unreviewed commit history remains pending.",
+      "sha256": "25a1ff92d925b2389e8409f42fb8ad7e033fceca8b5d1f07ed4ca4c28da53dc3",
+      "scope": "Exact snapshot only; unchanged content hash reused.",
+      "observed_commit_sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "observed_blob_sha": "d27771723e827baa5e2b34d01492783a42df9174",
+      "historical_commit_sha": "f5f4a2ceb0ff302f2e69fb33679501611eadee32",
+      "historical_blob_sha": "645221da63743de870501760a48694acdf7aef10",
+      "historical_sha256": "59469635bbbd21acddbc664d95e8d97147f454b2d8f4a0a89c7d2c5afbe67577",
+      "unchanged": true,
+      "history_range_review_complete": false
+    }
+  ],
+  "visuals": [
+    {
+      "source_id": "D01",
+      "primary_url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "visual_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-1-preview.png",
+      "sha256": "4dc6745950214bc221c29a5570fe537220843a58a7a6329a68d6332c610646bd",
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_receipt": "Current functions.exec tools.view_image returned actual pixels of this public raster. Cream ground carries a large dark high-contrast serif title, a red-brown italic word, monospaced metadata and thin horizontal rules. A dark diagram below links a short request to multiple dependency boxes. The hierarchy and diagram refer to the post subject; this is an experimental editorial page, not a generic product homepage.",
+      "published_at": "2026-12-02",
+      "original_work_date": null,
+      "work_family": "jim-nielsen-art-directed-posts-2026",
+      "visible_observation": "Cream ground carries a large dark high-contrast serif title, a red-brown italic word, monospaced metadata and thin horizontal rules. A dark diagram below links a short request to multiple dependency boxes. The hierarchy and diagram refer to the post subject; this is an experimental editorial page, not a generic product homepage.",
+      "limitations": "Static raster only, no playback, live interaction or measured typography/color values. Publication date is not silently assigned to asset creation."
+    },
+    {
+      "source_id": "D01",
+      "primary_url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "visual_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/addition-by-subtraction-2-preview.png",
+      "sha256": "724e2336c2d27815d724b2961f616f732061d2f9fb246c753833c29df2dc676c",
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_receipt": "Current functions.exec tools.view_image returned actual pixels of this public raster. Cream ruled ground carries a large dark serif title with red-brown italic second line, monospaced byline and a large struck-through Four beside Three. A red drop cap and crossed-out fourth size extend the subtraction theme. Some devices repeat the other variant, while the subtraction motif is specific to the post.",
+      "published_at": "2026-12-02",
+      "original_work_date": null,
+      "work_family": "jim-nielsen-art-directed-posts-2026",
+      "visible_observation": "Cream ruled ground carries a large dark serif title with red-brown italic second line, monospaced byline and a large struck-through Four beside Three. A red drop cap and crossed-out fourth size extend the subtraction theme. Some devices repeat the other variant, while the subtraction motif is specific to the post.",
+      "limitations": "Static raster only, no playback, live interaction or measured typography/color values. Publication date is not silently assigned to asset creation."
+    },
+    {
+      "source_id": "B08",
+      "primary_url": "https://www.davidminiatures.com/apple-tv-winter-village",
+      "visual_url": "https://images.squarespace-cdn.com/content/v1/5c96c007a09a7e3991a49889/991512b3-4c15-4d15-8823-4e8ef3407dca/DSC00132.jpg?format=1500w",
+      "sha256": "04c82017583e16c5b6490cecbbfef61c61e0ddb87f89bdbccd736c1cc95d3ed9",
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_receipt": "Current functions.exec tools.view_image returned actual pixels of this public raster. Snow-covered miniature foreground, two textured mammoths at left, warm-lit wooden Apple TV Village sign at center and large glass office buildings behind it. Craft textures and specific series references anchor the scene to the installation; shallow focus guides attention. This is one photograph, not playback or proof of production method.",
+      "published_at": "2026-12-12",
+      "original_work_date": null,
+      "work_family": "apple-tv-winter-village-2026",
+      "visible_observation": "Snow-covered miniature foreground, two textured mammoths at left, warm-lit wooden Apple TV Village sign at center and large glass office buildings behind it. Craft textures and specific series references anchor the scene to the installation; shallow focus guides attention. This is one photograph, not playback or proof of production method.",
+      "limitations": "Static raster only, no playback, live interaction or measured typography/color values. Publication date is not silently assigned to asset creation."
+    },
+    {
+      "source_id": "B09",
+      "primary_url": "https://www.coca-colacompany.com/media-center/coca-cola-2026-holiday-campaign",
+      "visual_url": "https://i.ytimg.com/vi/DqV0bcaIzNc/maxresdefault.jpg",
+      "sha256": "3fc4035b1d8b83cc9cd1d5b004fcb40a6d538a96929be29325be71a1bbe487c8",
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_receipt": "Current functions.exec tools.view_image returned actual pixels of this public raster. Foreground hand holds a condensation-covered Coca-Cola bottle above leaf-wrapped food; a softly focused person and second bottle sit behind it in warm light. Close product/hand/food relationships are visible; no idealized face detail or full domestic room can be assessed in this crop.",
+      "published_at": "2026-11-19",
+      "original_work_date": null,
+      "work_family": "coca-cola-enjoy-joy-2026",
+      "visible_observation": "Foreground hand holds a condensation-covered Coca-Cola bottle above leaf-wrapped food; a softly focused person and second bottle sit behind it in warm light. Close product/hand/food relationships are visible; no idealized face detail or full domestic room can be assessed in this crop.",
+      "limitations": "Static raster only, no playback, live interaction or measured typography/color values. Publication date is not silently assigned to asset creation."
+    }
+  ],
+  "date_observations": [
+    {
+      "subject": "Coca-Cola Enjoy Joy",
+      "primary_release": "2026-11-19",
+      "analysis_published": "2026-12-07T12:09:35Z",
+      "original_work_date": null,
+      "note": "Official release describes US versions; no extrapolation to all markets or global withdrawal of AI. Prior-year Santa illustration in analysis is not 2026 work."
+    },
+    {
+      "subject": "Apple TV Winter Village",
+      "analysis_published": "2026-12-12",
+      "primary_project_published": null,
+      "original_work_date": null,
+      "note": "Primary studio page undated; year copyright and URL asset timestamps do not date the work."
+    },
+    {
+      "subject": "Jim Nielsen art-directed-post experiment",
+      "analysis_published": "2026-12-02",
+      "screenshot_content_dates": [
+        "2026-11-10",
+        "2026-11-08"
+      ],
+      "original_work_date": null,
+      "note": "Dates printed in screenshots belong to post content, not capture dates; one experiment for independence."
+    },
+    {
+      "subject": "B06 Do Not Answer",
+      "published_at": "2026-08-31T00:00:25Z",
+      "note": "In planned archive chunk but outside current 90-day visual relevance; theoretical discussion not a matching visual pair."
+    }
+  ],
+  "editorial_review": {
+    "decision": "No admissions; strengthen watchlist evidence only",
+    "active_count": 0,
+    "watchlist_count": 3,
+    "reviewed_at": "2026-12-14T07:15:50Z",
+    "candidates": [
+      {
+        "id": "VNS-W002",
+        "status": "watchlist",
+        "concrete_visible_combination": true,
+        "reason": "Two directly viewed recent Jim Nielsen variants show the cream/display-serif/red-brown italic combination, but share one experiment and origin, with an editorial-blog context. A second independent current matching work in the stated marketing context and a demonstrated context-specific problem are still missing. Remain watchlist.",
+        "useful_convention": "Editorial typography can support reading and genre. The inspected subtraction motif and dependency diagram actually refer to the text.",
+        "justified_exception": "A deliberately art-directed essay may use expressive serif, italic emphasis and a warm paper-like ground; this is not automatically a generic marketing shell.",
+        "counterevidence": "Apple miniature and Coca-Cola still are subject-specific unrelated media; they cannot corroborate the website combination."
+      },
+      {
+        "id": "VNS-W001",
+        "status": "watchlist",
+        "reason": "One Coke crop shows a hand/product/food, not an independently assessed idealized face plus immaculate domestic scene; no motion review."
+      },
+      {
+        "id": "VNS-W003",
+        "status": "watchlist",
+        "reason": "Current search mainly finds rule lists and copies, not two independently viewed recent primary works. No new visual admission."
+      }
+    ],
+    "watchlist_evidence_ids_in_run_only": [
+      "E-D01-nielsen-1-2026W51",
+      "E-D01-nielsen-2-2026W51"
+    ]
+  },
+  "source_proposals": [
+    {
+      "url": "https://lookjar.com/blog/website-looks-ai-generated",
+      "published_at": "2026-11-27",
+      "decision": "Not added to registry or active evidence",
+      "limits": "Article reports Oct 22 counts and Nov 29 homepage read under a Nov 27 byline; modification date unknown. Underlying sample and lineage not independently verified; no dated matching primary pair viewed. Rule thresholds do not establish authorship or quality."
+    },
+    {
+      "url": "https://antiwebslop.com/en/blog/cream-background-serif-ai-website",
+      "published_at": "2026-12-09",
+      "decision": "Not added to registry or active evidence",
+      "limits": "Self-selected measured sites and automatic color/font rule, not a verified independent visual pair. Author explicitly notes weak separation. No scripts or scoring tool executed; no prevalence inference."
+    }
+  ],
+  "errors_and_limits": [
+    "Monitoring cap spent: 13 due endpoints deferred, 46 of 68 registry endpoints outside this fetcher run; HTTP success and unchanged bodies are not range review.",
+    "A14 and A15 DOI access blocked; registered B11 and its agency index HTTP 403. No bypass.",
+    "B10 archive chunk only partly read; B11 blocked; remaining 61 contiguous source ranges unresolved.",
+    "D01 fresh reading and Git snapshots beyond old gaps cannot advance their contiguous coverage.",
+    "No matching pair of two independent current origins/work families in the stated context; no motion, interactions or AI-authorship inference from pixels.",
+    "Consumer revision remains expired since 2026-11-12T22:16:37Z. Publication validation is expected to reject renewal; preserve original bytes/dates."
+  ],
+  "pending": [
+    {
+      "source_id": "A01",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A02",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A03",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A05",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A06",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A07",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A08",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A09",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A10",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A11",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A12",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A13",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "A14",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "A15",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "B01",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B02",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "B03",
+      "from": "2026-09-22T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B05",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B06",
+      "from": "2026-09-22T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B07",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B08",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B09",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B10",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B11",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B12",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B13",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B14",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "B15",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "C01",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "C02",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "C03",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "C04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D01",
+      "from": "2026-10-22T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D03",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "access_or_size"
+    },
+    {
+      "source_id": "D04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D05",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D06",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D07",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D08",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "D09",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E01",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E02",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E03",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E05",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E06",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E07",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E08",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E09",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E10",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E11",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E12",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E13",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E14",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E15",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "E16",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "F04",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "F05",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    },
+    {
+      "source_id": "F06",
+      "from": "2026-07-24T22:06:08Z",
+      "through": "2026-12-14T07:03:58Z",
+      "reason": "Complete date-range and primary-visual review remains pending; preserve this interval.",
+      "priority": "content_review"
+    }
+  ],
+  "preserved_consumer": {
+    "sha256": "4878bd4fc9ca70854cb6a19219691f3ef9243b1b2fbf20813f7c8b791602a543",
+    "updated_at": "2026-10-22T22:16:37Z",
+    "review_after": "2026-11-12T22:16:37Z"
+  },
+  "tests": [
+    {
+      "command": "python automation/visual-signals/scripts/workflow.py render --publication",
+      "exit_code": 1,
+      "reason": "revision future/expired"
+    },
+    {
+      "command": "python automation/visual-signals/scripts/workflow.py validate --publication",
+      "exit_code": 1,
+      "reason": "revision future/expired"
+    },
+    {
+      "command": "python automation/visual-signals/scripts/workflow.py render",
+      "exit_code": 0,
+      "reason": "passed"
+    },
+    {
+      "command": "python automation/visual-signals/scripts/workflow.py validate",
+      "exit_code": 0,
+      "reason": "passed"
+    },
+    {
+      "command": "python -m unittest discover -s automation/visual-signals/tests -v",
+      "exit_code": 0,
+      "reason": "passed"
+    },
+    {
+      "command": "node --test scripts/test_current_signals.mjs",
+      "exit_code": 0,
+      "reason": "passed"
+    },
+    {
+      "command": "python scripts/check_package.py",
+      "exit_code": 0,
+      "reason": "passed"
+    }
+  ],
+  "publication": {
+    "intent": "One atomic commit: state and current run JSON/Markdown only; new watchlist observations stay in the run journal because the expired last-good revision is preserved under RUNBOOK step 5. Original expected SHA, force=false.",
+    "readback": "Pending post-commit exact-SHA tree/content/hash checks and one canonical existing-helper probe. Post-commit proof cannot be embedded in this same commit."
+  },
+  "watchlist_evidence_in_run_only": [
+    {
+      "id": "E-D01-nielsen-1-2026W51",
+      "source_id": "D01",
+      "origin_url": "https://karlkoch.me/writing/weekly-links-9th-december-2026",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "author_or_publisher": "Jim Nielsen",
+      "kind": "primary_visual_example",
+      "medium": "web screenshot",
+      "access": "full",
+      "published_at": "2026-12-02",
+      "modified_at": null,
+      "first_observed_at": "2026-12-14T07:12:36Z",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "original_work_date": null,
+      "visible_observation": "Cream ground carries a large dark high-contrast serif title, a red-brown italic word, monospaced metadata and thin horizontal rules. A dark diagram below links a short request to multiple dependency boxes. The hierarchy and diagram refer to the post subject; this is an experimental editorial page, not a generic product homepage.",
+      "independent_origin_id": "jim-nielsen-art-direction-experiment",
+      "work_family": "jim-nielsen-art-directed-posts-2026",
+      "limitations": "Two variants from one author and one experiment are one origin/work family for admission. Screenshot content dates Nov 8/10 do not establish capture or generation dates. Static crop only; no UI interaction or font-name/HEX measurement. Editorial blog context differs from the candidate marketing context.",
+      "quote": null,
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-1-preview.png",
+      "visual_receipt": "Current cloud functions.exec called tools.view_image for the downloaded public raster and returned actual visible pixels; SHA-256 4dc6745950214bc221c29a5570fe537220843a58a7a6329a68d6332c610646bd. Cream ground carries a large dark high-contrast serif title, a red-brown italic word, monospaced metadata and thin horizontal rules. A dark diagram below links a short request to multiple dependency boxes. The hierarchy and diagram refer to the post subject; this is an experimental editorial page, not a generic product homepage.",
+      "relevance_at": "2026-12-02",
+      "relevance_kind": "dated_analysis_of_examples",
+      "current_relevance_basis": "Dated Dec 2 primary account publishes its own experimental screenshot variants; registered Karl Koch Dec 9 links lead to it. Article date is distinct from unknown screenshot creation date."
+    },
+    {
+      "id": "E-D01-nielsen-2-2026W51",
+      "source_id": "D01",
+      "origin_url": "https://karlkoch.me/writing/weekly-links-9th-december-2026",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "author_or_publisher": "Jim Nielsen",
+      "kind": "primary_visual_example",
+      "medium": "web screenshot",
+      "access": "full",
+      "published_at": "2026-12-02",
+      "modified_at": null,
+      "first_observed_at": "2026-12-14T07:12:36Z",
+      "checked_at": "2026-12-14T07:15:50Z",
+      "original_work_date": null,
+      "visible_observation": "Cream ruled ground carries a large dark serif title with red-brown italic second line, monospaced byline and a large struck-through Four beside Three. A red drop cap and crossed-out fourth size extend the subtraction theme. Some devices repeat the other variant, while the subtraction motif is specific to the post.",
+      "independent_origin_id": "jim-nielsen-art-direction-experiment",
+      "work_family": "jim-nielsen-art-directed-posts-2026",
+      "limitations": "Two variants from one author and one experiment are one origin/work family for admission. Screenshot content dates Nov 8/10 do not establish capture or generation dates. Static crop only; no UI interaction or font-name/HEX measurement. Editorial blog context differs from the candidate marketing context.",
+      "quote": null,
+      "visual_inspected": true,
+      "visual_inspected_at": "2026-12-14T07:15:50Z",
+      "visual_method": "view_image",
+      "visual_url": "https://cdn.jim-nielsen.com/blog/2026/art-direction/addition-by-subtraction-2-preview.png",
+      "visual_receipt": "Current cloud functions.exec called tools.view_image for the downloaded public raster and returned actual visible pixels; SHA-256 724e2336c2d27815d724b2961f616f732061d2f9fb246c753833c29df2dc676c. Cream ruled ground carries a large dark serif title with red-brown italic second line, monospaced byline and a large struck-through Four beside Three. A red drop cap and crossed-out fourth size extend the subtraction theme. Some devices repeat the other variant, while the subtraction motif is specific to the post.",
+      "relevance_at": "2026-12-02",
+      "relevance_kind": "dated_analysis_of_examples",
+      "current_relevance_basis": "Dated Dec 2 primary account publishes its own experimental screenshot variants; registered Karl Koch Dec 9 links lead to it. Article date is distinct from unknown screenshot creation date."
+    }
+  ]
+}
